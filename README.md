@@ -61,10 +61,8 @@ Hackathons are where I experiment with AI models and APIs under a deadline. I ha
 
 ## Activity
 
-[![Saamarth’s recent GitHub contributions plotted by day](https://github-readme-activity-graph.vercel.app/graph?username=SaamarthS&bg_color=17222e&color=a3dcd5&line=80d9cb&point=ffae74&area=true&hide_border=true&hide_title=true)](https://github.com/SaamarthS?tab=overview#js-contribution-activity)
-
-**Featured projects, 2–29 Nov 2026** · 3 commits by me on the default branches · 1 active day · 1 of 4 projects updated
+[![GitHub contributions over 26 weeks, with 11 active days. Snapshot through November 29, 2026.](./assets/activity.svg)](https://github.com/SaamarthS?tab=overview#js-contribution-activity)
 
 ## Connect
 
-[Portfolio](https://saamarths.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/saamarth-s-0bba86332/)
+[`Portfolio ↗`](https://saamarths.vercel.app/)  [`LinkedIn ↗`](https://www.linkedin.com/in/saamarth-s-0bba86332/)
