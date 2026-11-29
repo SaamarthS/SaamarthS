@@ -1,5 +1,19 @@
 ![Animated pixel-art workshop](./workshop.gif)
 
+# Hey, I’m Saamarth
+
+[About](#about) · [Projects](#project-highlights) · [Toolkit](#toolkit) · [Activity](#activity) · [Connect](#connect)
+
+## About
+
+I like taking a prototype far enough that someone can actually use it. That’s where I learn the most. A detector can flag a defect, but the person inspecting the board still needs to see where it is and decide what to do next.
+
+Hackathons are where I experiment with AI models and APIs under a deadline. I have a soft spot for the scenes where Peter Parker and Tony Stark are hunched over a workbench. There’s a little nod to that in the banner.
+
+- **Building** web apps with Python and the MERN stack.
+- **Exploring** computer vision for hands-on inspection work.
+- **Practicing** algorithms on LeetCode.
+
 ## Project highlights
 
 <table>
@@ -36,3 +50,21 @@
 </td>
 </tr>
 </table>
+
+## Toolkit
+
+| What I build | Tools I use |
+| --- | --- |
+| Web apps and APIs | MongoDB · Express · React · Node.js |
+| Computer vision | Python · OpenCV · YOLO |
+| Inspection dashboards and edge systems | Streamlit · Flask · Jetson Nano |
+
+## Activity
+
+[![Saamarth’s recent GitHub contributions plotted by day](https://github-readme-activity-graph.vercel.app/graph?username=SaamarthS&bg_color=17222e&color=a3dcd5&line=80d9cb&point=ffae74&area=true&hide_border=true&hide_title=true)](https://github.com/SaamarthS?tab=overview#js-contribution-activity)
+
+**Featured projects, 2–29 Nov 2026** · 3 commits by me on the default branches · 1 active day · 1 of 4 projects updated
+
+## Connect
+
+[Portfolio](https://saamarths.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/saamarth-s-0bba86332/)
