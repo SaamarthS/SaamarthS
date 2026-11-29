@@ -5,11 +5,11 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="./assets/projects/silk.svg" width="100%" alt="computer vision"><br>
-<h3>Silk quality inspection</h3>
-<p>I built the dashboard CSB inspectors use to review silk grades and print reports from the conveyor line.</p>
-<p><sub>Flask · YOLOv8 · Jetson Nano</sub></p>
-<p><a href="https://saamarths.vercel.app/projects">Project write-up ↗</a></p>
+<img src="./assets/projects/autograde.svg" width="100%" alt="computer vision"><br>
+<h3>AutoGrade · PCB Quality Inspector</h3>
+<p>Upload a circuit board photo to see suspected defects, get a quality grade, and download a PDF inspection report.</p>
+<p><sub>Python · YOLO · Streamlit</sub></p>
+<p><a href="https://github.com/SaamarthS/AutoGrade-Automatic-PCB-Quality-detection">Source ↗</a> · <a href="https://autogradepcb.streamlit.app/">Try it ↗</a></p>
 </td>
 <td width="50%" valign="top">
 <img src="./assets/projects/grind.svg" width="100%" alt="study tools"><br>
