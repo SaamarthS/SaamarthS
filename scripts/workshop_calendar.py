@@ -27,14 +27,13 @@ def draw(days, end):
     counts = Counter(day.strftime("%b %Y") for day in dates if days[day])
     busiest = counts.most_common(1)
     note = f'{busiest[0][0]} · {busiest[0][1]} active days' if busiest else 'No activity in this period'
-    colors = ["#29363e", "#40675f", "#539c8a", "#81d6b5", "#efb978"]
+    colors = ["#323231", "#ff6e54", "#ff927c", "#ffb39f", "#f2f2f0"]
     parts = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 188" role="img">',
              f'<title>{active} active days from {start} to {end}</title>',
-             '<style>text{font-family:monospace}@keyframes breathe{50%{opacity:.55}}.lamp{animation:breathe 4s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.lamp{animation:none}}</style>',
-             '<rect width="800" height="188" rx="10" fill="#17212a"/>',
-             '<circle class="lamp" cx="19" cy="22" r="4" fill="#81d6b5"/>',
-             '<text x="31" y="27" fill="#d1dedb" font-size="14">Contribution history</text>',
-             f'<text x="778" y="27" text-anchor="end" fill="#a4b7be" font-size="13">{start:%d %b %Y} – {end:%d %b %Y}</text>']
+             '<style>text{font-family:Consolas,monospace}.label{font-family:Arial,sans-serif;font-weight:700}</style>',
+             '<rect x=".5" y=".5" width="799" height="187" fill="#131312" stroke="#424240"/>',
+             '<text class="label" x="15" y="27" fill="#f2f2f0" font-size="14">Contribution history</text>',
+             f'<text x="785" y="27" text-anchor="end" fill="#cececa" font-size="11">{start:%d %b %Y} – {end:%d %b %Y}</text>']
     for row in range(7):
         for week in range(26):
             level = days[dates[7 * week + row]]
@@ -42,10 +41,10 @@ def draw(days, end):
             h = [0, 4, 9, 14, 20][level]
             parts.append(f'<path fill="{colors[level]}" d="M{x:.1f} {y-h}h19l5 -4h-19z"/>')
             if h:
-                parts.append(f'<path fill="#446e65" d="M{x:.1f} {y-h}h19v{h}h-19z"/><path fill="#34514c" d="M{x+19:.1f} {y-h}l5 -4v{h}l-5 4z"/>')
-    parts.extend(['<path d="M18 143h762" stroke="#36454b"/>',
-                  f'<text x="18" y="170" fill="#8bdfcc" font-size="14">{active} active days</text>',
-                  f'<text x="778" y="170" text-anchor="end" fill="#efc397" font-size="13">Busiest month · {note}</text></svg>'])
+                parts.append(f'<path fill="#ff2600" d="M{x:.1f} {y-h}h19v{h}h-19z"/><path fill="#9d1e0b" d="M{x+19:.1f} {y-h}l5 -4v{h}l-5 4z"/>')
+    parts.extend(['<path d="M1 144h798" stroke="#424240"/>',
+                  f'<text class="label" x="15" y="170" fill="#ff8e77" font-size="14">{active} active days</text>',
+                  f'<text x="785" y="170" text-anchor="end" fill="#cececa" font-size="11">Busiest month · {note}</text></svg>'])
     return ''.join(parts)
 
 
