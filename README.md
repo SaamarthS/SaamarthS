@@ -1,6 +1,10 @@
 <p><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/SaamarthS/SaamarthS/main/assets/workshop/workshop-still.png"><img src="./workshop.gif" width="100%" alt="Saamarth codes, works on a circuit board and plays guitar in his red-orange and cobalt pixel workshop."></picture><br><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SaamarthS/SaamarthS/main/assets/workshop/identity-mobile.svg"><source media="(max-width: 940px)" srcset="https://raw.githubusercontent.com/SaamarthS/SaamarthS/main/assets/workshop/identity-medium.svg"><img src="./assets/workshop/identity.svg" alt="Saamarth S · Software / Hardware / Music" width="100%"></picture></p>
 
-<p align="center"><a href="#about"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SaamarthS/SaamarthS/main/assets/workshop/nav-about-mobile.svg"><img src="./assets/workshop/nav-about.svg" alt="About" width="19%"></picture></a><a href="#project-highlights"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SaamarthS/SaamarthS/main/assets/workshop/nav-projects-mobile.svg"><img src="./assets/workshop/nav-projects.svg" alt="Projects" width="19%"></picture></a><a href="#toolkit"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SaamarthS/SaamarthS/main/assets/workshop/nav-toolkit-mobile.svg"><img src="./assets/workshop/nav-toolkit.svg" alt="Toolkit" width="19%"></picture></a><a href="#activity"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SaamarthS/SaamarthS/main/assets/workshop/nav-activity-mobile.svg"><img src="./assets/workshop/nav-activity.svg" alt="Activity" width="19%"></picture></a><a href="#connect"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SaamarthS/SaamarthS/main/assets/workshop/nav-connect-mobile.svg"><img src="./assets/workshop/nav-connect.svg" alt="Connect" width="19%"></picture></a></p>
+<p align="center"><a href="#about"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SaamarthS/SaamarthS/main/assets/workshop/nav-about-mobile.svg"><img src="./assets/workshop/nav-about.svg" alt="About" width="16%"></picture></a><a href="#project-highlights"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SaamarthS/SaamarthS/main/assets/workshop/nav-projects-mobile.svg"><img src="./assets/workshop/nav-projects.svg" alt="Projects" width="16%"></picture></a><a href="#achievements"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SaamarthS/SaamarthS/main/assets/workshop/nav-achievements-mobile.svg"><img src="./assets/workshop/nav-achievements.svg" alt="Achievements" width="16%"></picture></a><a href="#toolkit"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SaamarthS/SaamarthS/main/assets/workshop/nav-toolkit-mobile.svg"><img src="./assets/workshop/nav-toolkit.svg" alt="Toolkit" width="16%"></picture></a><a href="#activity"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SaamarthS/SaamarthS/main/assets/workshop/nav-activity-mobile.svg"><img src="./assets/workshop/nav-activity.svg" alt="Activity" width="16%"></picture></a><a href="#connect"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SaamarthS/SaamarthS/main/assets/workshop/nav-connect-mobile.svg"><img src="./assets/workshop/nav-connect.svg" alt="Connect" width="16%"></picture></a></p>
+
+<!-- spotify -->
+<a href="https://open.spotify.com/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SaamarthS/SaamarthS/main/assets/workshop/spotify-mobile.svg"><img src="./assets/workshop/spotify.svg" alt="Spotify listening card. Current or last played track." width="100%"></picture></a>
+<!-- /spotify -->
 
 <a name="about"></a>
 
@@ -33,6 +37,10 @@
 </tr>
 </table>
 
+<a name="achievements"></a>
+
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SaamarthS/SaamarthS/main/assets/workshop/achievements-mobile.svg"><img src="./assets/workshop/achievements.svg" alt="Achievements. First place at the She Safe Buildathon. Top 25% in Winter Consultancy at IIT Guwahati." width="100%"></picture>
+
 <a name="toolkit"></a>
 
 <picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SaamarthS/SaamarthS/main/assets/workshop/heading-toolkit-mobile.svg"><img src="./assets/workshop/heading-toolkit.svg" alt="Toolkit" width="100%"></picture>
@@ -44,6 +52,8 @@
 <picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SaamarthS/SaamarthS/main/assets/workshop/heading-activity-mobile.svg"><img src="./assets/workshop/heading-activity.svg" alt="Activity" width="100%"></picture>
 
 <a href="https://github.com/SaamarthS?tab=overview#js-contribution-activity"><img src="./assets/activity.svg" width="100%" alt="Isometric GitHub contribution history with active days and the busiest month"></a>
+
+<a href="https://leetcode.com/u/Saamarth_S/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/SaamarthS/SaamarthS/main/assets/workshop/leetcode-mobile.svg"><img src="./assets/workshop/leetcode.svg" alt="Saamarth_S on LeetCode. Problems solved by difficulty." width="100%"></picture></a>
 
 <a name="connect"></a>
 
